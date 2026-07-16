@@ -1,0 +1,2964 @@
+[
+{
+"num": 1,
+"name": "Recepción de residuos",
+"machines": [
+{
+"code": "MRF-01-REC-HOP-001",
+"name": "Receiving Hopper (Tolva de recepción)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Revestimiento antiabrasivo de pared de impacto (liner)",
+"Compuerta de descarga inferior"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": [
+"Cilindro hidráulico de compuerta de tolva"
+]
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-01-REC-WLD-001",
+"name": "Wheel Loader (Cargador frontal)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-01-REC-EXC-001",
+"name": "Excavator with Grapple (Excavadora con grapa)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 2,
+"name": "Pesaje",
+"machines": [
+{
+"code": "MRF-02-WGH-SCL-001",
+"name": "Truck Scale (Báscula de camiones)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Celda de carga (load cell) de báscula",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 3,
+"name": "Descarga",
+"machines": [
+{
+"code": "MRF-03-UNL-FLR-001",
+"name": "Tipping Floor y sistema de contención de descarga",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 4,
+"name": "Alimentación",
+"machines": [
+{
+"code": "MRF-04-FED-RCV-001",
+"name": "Receiving Conveyor (Transportador de recepción)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda del receiving conveyor",
+"Rodamiento de tambor motriz"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor del receiving conveyor",
+"Reductor del receiving conveyor"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-04-FED-APR-001",
+"name": "Apron Feeder (Alimentador de placas / delantal)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 5,
+"name": "Tolva",
+"machines": [
+{
+"code": "MRF-05-HOP-BUF-001",
+"name": "Tolva intermedia de proceso (buffer hopper)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 6,
+"name": "Dosificación",
+"machines": [
+{
+"code": "MRF-06-MET-CV-001",
+"name": "Metering Conveyor (Transportador dosificador)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 7,
+"name": "Transportadores",
+"machines": [
+{
+"code": "MRF-07-CV-TRF-001",
+"name": "Transfer Conveyor",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-07-CV-INC-001",
+"name": "Inclined Conveyor",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-07-CV-HOR-001",
+"name": "Horizontal Conveyor",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-07-CV-SRT-001",
+"name": "Sorting Conveyor",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 8,
+"name": "Abridor de bolsas",
+"machines": [
+{
+"code": "MRF-08-BB-BBK-001",
+"name": "Bag Breaker (Abridor de bolsas)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Cuchilla / púa de rotor de bag breaker"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 9,
+"name": "Trommel",
+"machines": [
+{
+"code": "MRF-09-SCR-TRM-001",
+"name": "Trommel Screen (Criba rotativa / trommel)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Panel de malla / sección perforada de trommel",
+"Rueda de soporte (trunnion wheel)"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 10,
+"name": "OCC Screen",
+"machines": [
+{
+"code": "MRF-10-SCR-OCC-001",
+"name": "OCC Screen (Criba de cartón corrugado)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Disco / estrella de OCC screen"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 11,
+"name": "Fiber Screen",
+"machines": [
+{
+"code": "MRF-11-SCR-FIB-001",
+"name": "Fiber Screen (Criba de fibra)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 12,
+"name": "Glass Breaker",
+"machines": [
+{
+"code": "MRF-12-GLS-GBK-001",
+"name": "Glass Breaker Screen / Glass Breaker",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-12-GLS-CLN-001",
+"name": "Glass Cleanup System",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 13,
+"name": "Disc Screen",
+"machines": [
+{
+"code": "MRF-13-SCR-DSC-001",
+"name": "Disc Screen (Criba de discos genérica)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 14,
+"name": "Ballistic Separator",
+"machines": [
+{
+"code": "MRF-14-SEP-BAL-001",
+"name": "Ballistic Separator (Separador balístico)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Paleta / paddle de separador balístico"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-14-SEP-AIR-001",
+"name": "Air Separator (Separador neumático / air drum / air knife)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 15,
+"name": "Magnetic Separation",
+"machines": [
+{
+"code": "MRF-15-MAG-OVB-001",
+"name": "Overband Magnet (Imán de banda cruzada)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda de descarga del overband magnet"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-15-MAG-DRM-001",
+"name": "Drum Magnet (Tambor magnético)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-15-MAG-SEP-001",
+"name": "Magnetic Separator (estación completa de ferrosos)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 16,
+"name": "Eddy Current",
+"machines": [
+{
+"code": "MRF-16-ECS-ECS-001",
+"name": "Eddy Current Separator (Separador de corrientes de Foucault)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Rotor de imanes de Eddy Current"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor de banda de ECS",
+"Motor de rotor magnético de alta velocidad",
+"Reductor de banda de ECS"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 17,
+"name": "Optical Sorting Pellenc ST",
+"machines": [
+{
+"code": "MRF-17-OS-GEN-001",
+"name": "Optical Sorter (arquitectura genérica de clasificador óptico)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda de alta velocidad del optical sorter",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor de banda de presentación del optical sorter",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula de eyección de optical sorter"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC / controlador de interfaz de optical sorter",
+"Sensor fotoeléctrico de presencia / nivel",
+"Cámara NIR (Near Infrared)",
+"Cámara RGB / VIS",
+"Sistema de iluminación LED de escena",
+"Matriz de boquillas de eyección neumática",
+"PC industrial / procesador de clasificación con GPU",
+"Pulsador de parada de emergencia (E-Stop)",
+"Filtro de aire comprimido de máquina óptica"
+]
+}
+]
+},
+{
+"code": "MRF-17-OS-MISP-001",
+"name": "Pellenc ST Mistral+",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-17-OS-MISC-001",
+"name": "Pellenc ST Mistral Compact",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-17-OS-QCP-001",
+"name": "Pellenc QC+",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-17-OS-AIS-001",
+"name": "Pellenc AISEE",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-17-OS-CNS-001",
+"name": "Pellenc CNS Brain",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": []
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": []
+}
+]
+},
+{
+"code": "MRF-17-OS-XPT-001",
+"name": "Pellenc XPERT",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": []
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": []
+}
+]
+}
+]
+},
+{
+"num": 18,
+"name": "Manual Quality Control",
+"machines": [
+{
+"code": "MRF-18-QC-MSS-001",
+"name": "Manual Sorting Stations (Estaciones de clasificación manual)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 19,
+"name": "Plastic Recovery",
+"machines": [
+{
+"code": "MRF-19-PLS-LIN-001",
+"name": "Plastic Recovery Line (Línea de recuperación de plásticos)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 20,
+"name": "Metal Recovery",
+"machines": [
+{
+"code": "MRF-20-MET-LIN-001",
+"name": "Metal Recovery Line (Línea de recuperación de metales)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 21,
+"name": "Empacado",
+"machines": [
+{
+"code": "MRF-21-BAL-PL3-001",
+"name": "PL3-017L Single Baler (Prensa empacadora de una sola cámara / referencia de familia)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": [
+"Unidad de potencia hidráulica (HPU) del baler",
+"Cilindro principal de compactación del baler"
+]
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 22,
+"name": "Amarre automático",
+"machines": [
+{
+"code": "MRF-22-BAL-WTR-001",
+"name": "Automatic Wire Tie System (Sistema de amarre automático de alambre)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Alambre de amarre de pacas (baling wire)"
+]
+}
+]
+}
+]
+},
+{
+"num": 23,
+"name": "Transporte de pacas",
+"machines": [
+{
+"code": "MRF-23-BAL-BCV-001",
+"name": "Bale Conveyor (Transportador de pacas)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 24,
+"name": "Almacenamiento",
+"machines": [
+{
+"code": "MRF-24-STG-SCV-001",
+"name": "Storage Conveyor / Bale Storage System",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 25,
+"name": "Embarque",
+"machines": [
+{
+"code": "MRF-25-SHP-FLK-001",
+"name": "Forklift (Montacargas de patio / almacén)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-25-SHP-DOK-001",
+"name": "Loading Dock Equipment (Equipos de muelle de carga)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 26,
+"name": "Equipos auxiliares",
+"machines": [
+{
+"code": "MRF-26-AUX-DC-001",
+"name": "Dust Collector (Colector de polvo)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-DE-001",
+"name": "Dust Extraction System (Red de extracción de polvo)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-RAD-001",
+"name": "Radiation Detector (Detector de radiación en recepción)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-VAC-001",
+"name": "Industrial Vacuum System",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-WTR-001",
+"name": "Water Systems (Agua industrial / dust suppression)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-WWS-001",
+"name": "Wastewater Systems",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-HVAC-001",
+"name": "HVAC de planta y cabinas de sorting",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-LGT-001",
+"name": "Lighting Systems (Iluminación industrial)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-26-AUX-CCTV-001",
+"name": "CCTV (Videovigilancia industrial)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 27,
+"name": "Automatización",
+"machines": [
+{
+"code": "MRF-27-AUT-PLC-001",
+"name": "PLC Panels (Tableros de PLC de línea / planta)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC principal de línea MRF",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-27-AUT-SCD-001",
+"name": "SCADA Servers (Servidores SCADA)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-27-AUT-NET-001",
+"name": "Industrial Network Cabinets (Gabinetes de red industrial)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 28,
+"name": "Sistemas eléctricos",
+"machines": [
+{
+"code": "MRF-28-ELE-SUB-001",
+"name": "Substations / Transformers (Subestación y transformadores)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-28-ELE-MCC-001",
+"name": "MCC (Motor Control Center)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-28-ELE-ERM-001",
+"name": "Electrical Room (Sala eléctrica)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-28-ELE-UPS-001",
+"name": "UPS (Sistemas de alimentación ininterrumpida)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-28-ELE-EPS-001",
+"name": "Emergency Power Systems (Generación de emergencia)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": []
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+}
+]
+},
+{
+"num": 29,
+"name": "Sistemas neumáticos",
+"machines": [
+{
+"code": "MRF-29-PNE-CMP-001",
+"name": "Air Compressor (Compresor de aire)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Elemento filtrante de línea de aire / coalescer"
+]
+}
+]
+},
+{
+"code": "MRF-29-PNE-DRY-001",
+"name": "Air Dryer (Secador de aire)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Elemento filtrante de línea de aire / coalescer"
+]
+}
+]
+},
+{
+"code": "MRF-29-PNE-TNK-001",
+"name": "Compressed Air Tank (Tanque pulmón)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Elemento filtrante de línea de aire / coalescer"
+]
+}
+]
+},
+{
+"code": "MRF-29-PNE-FRL-001",
+"name": "FRL y red de distribución de aire",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Elemento filtrante de línea de aire / coalescer"
+]
+}
+]
+}
+]
+},
+{
+"num": 30,
+"name": "Sistemas hidráulicos",
+"machines": [
+{
+"code": "MRF-30-HYD-HPU-001",
+"name": "Hydraulic Power Unit (Unidades hidráulicas de planta)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-31-SAF-FSS-001",
+"name": "Fire Suppression System (Sistema contra incendio)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-31-SAF-LOTO-001",
+"name": "Sistema de LOTO, señalización y dispositivos de seguridad de planta",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": []
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-32-MNT-WKS-001",
+"name": "Maintenance Workshop Equipment (Equipamiento de taller)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)"
+]
+}
+]
+},
+{
+"code": "MRF-32-MNT-LUB-001",
+"name": "Lubrication Systems (Sistemas de lubricación)",
+"systems": [
+{
+"name": "1. Sistema Mecánico",
+"items": [
+"Banda transportadora de proceso",
+"Rodamiento de soporte de eje"
+]
+},
+{
+"name": "2. Sistema Motriz",
+"items": [
+"Motor eléctrico principal",
+"Reductor / Gearbox principal"
+]
+},
+{
+"name": "3. Sistema Hidráulico",
+"items": []
+},
+{
+"name": "4. Sistema Neumático",
+"items": [
+"Electroválvula neumática de eyección / actuador"
+]
+},
+{
+"name": "5. Sistema Eléctrico",
+"items": []
+},
+{
+"name": "6. Sistema Electrónico",
+"items": [
+"PLC de máquina / celda",
+"Sensor fotoeléctrico de presencia / nivel",
+"Pulsador de parada de emergencia (E-Stop)",
+"Grasa de rodamientos de uso general de planta"
+]
+}
+]
+}
+]
+}
+]

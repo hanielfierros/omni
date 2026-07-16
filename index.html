@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1B5E20" />
+  <meta name="description" content="DOMINIUS — OMNI Maintenance ERP. Maintenance Engineering." />
+  <title>DOMINIUS · OMNI · Maintenance ERP</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/png" href="Omni-Logo-green.png" />
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- HEADER -->
+    <header class="header" role="banner">
+      <button type="button" class="icon-btn" id="menuToggle" aria-label="Open menu" title="Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+
+      <button type="button" class="brand" id="brandBtn" title="Go to main dashboard">
+        <img class="brand-logo" src="Omni-Logo-green.png" alt="OMNI logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">OMNI</span>
+          <span class="brand-sub">DOMINIUS · Maintenance ERP</span>
+        </span>
+      </button>
+
+      <div class="header-center">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+          </svg>
+          <input
+            class="search-input"
+            id="globalSearch"
+            type="search"
+            placeholder="Search modules & submodules…  (Ctrl+K)"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <div class="search-results" id="searchResults" role="listbox" aria-label="Search results"></div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="clock-box" title="US Eastern Time">
+          <span class="clock-time" id="clockTime">--:--:--</span>
+          <span class="clock-label" id="clockDate">US Eastern · ET</span>
+        </div>
+
+        <button type="button" class="icon-btn" id="sidebarToggle" aria-label="Hide modules panel" title="Hide modules panel (Ctrl+B)">
+          <!-- icon injected by JS -->
+        </button>
+
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Dark mode" title="Theme (Ctrl+D)">
+          <!-- icon injected by JS -->
+        </button>
+      </div>
+    </header>
+
+    <!-- TICKER -->
+    <div class="ticker" role="marquee" aria-label="Important information">
+      <span class="ticker-badge">KPI</span>
+      <div class="ticker-viewport">
+        <div class="ticker-track" id="tickerTrack"></div>
+      </div>
+    </div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar" aria-label="ERP modules">
+      <div class="sidebar-head">
+        <span class="sidebar-title">Modules</span>
+        <button
+          type="button"
+          class="sidebar-hide-btn"
+          id="sidebarHideBtn"
+          title="Hide modules panel"
+          aria-label="Hide modules panel"
+        >
+          <!-- icon injected by JS -->
+        </button>
+      </div>
+      <div class="sidebar-filter">
+        <input type="search" id="sidebarFilter" placeholder="Filter modules…" autocomplete="off" />
+      </div>
+      <nav class="module-nav" id="moduleNav" aria-label="Module navigation"></nav>
+    </aside>
+
+    <!-- Floating show button when sidebar is hidden -->
+    <button
+      type="button"
+      class="sidebar-show-fab"
+      id="sidebarShowBtn"
+      title="Show modules panel"
+      aria-label="Show modules panel"
+    ></button>
+
+    <!-- MAIN -->
+    <main class="main" id="mainContent" role="main" aria-live="polite"></main>
+
+    <!-- ALWAYS-VISIBLE COLOR LEGEND -->
+    <div class="color-legend" id="colorLegend" role="note" aria-label="Color scale legend">
+      <span class="color-legend-title">Color scale</span>
+      <span class="color-legend-item"><span class="sem-dot green"></span><strong>Green</strong> — Excellent / On target / Low risk / Controlled</span>
+      <span class="color-legend-item"><span class="sem-dot yellow"></span><strong>Yellow</strong> — Watch / Moderate risk / In progress / Needs follow-up</span>
+      <span class="color-legend-item"><span class="sem-dot red"></span><strong>Red</strong> — Critical / Off target / High risk / Immediate action</span>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <span>DOMINIUS v0.1 · Main structure · OMNI</span>
+      <span class="footer-right">Department of Applied Aeronautical Engineering</span>
+    </footer>
+  </div>
+
+  <div class="overlay" id="overlay" aria-hidden="true"></div>
+  <div class="toast-host" id="toastHost" aria-live="polite"></div>
+
+  <!-- Flat folder: no subdirectories -->
+  <script src="icons.js"></script>
+  <script src="modules-data.js"></script>
+  <script src="management-data.js"></script>
+  <script src="management.js"></script>
+  <script src="flight-watch-data.js"></script>
+  <script src="flight-watch.js"></script>
+  <script src="inspection-data.js"></script>
+  <script src="inspection.js"></script>
+  <script src="resource-planning-data.js"></script>
+  <script src="resource-planning.js"></script>
+  <script src="planning-extra-data.js"></script>
+  <script src="planning-extra.js"></script>
+  <script src="production-data.js"></script>
+  <script src="production.js"></script>
+  <script src="line-mx-data.js"></script>
+  <script src="line-mx.js"></script>
+  <script src="base-mx-data.js"></script>
+  <script src="base-mx.js"></script>
+  <script src="preventive-data.js"></script>
+  <script src="preventive.js"></script>
+  <script src="corrective-data.js"></script>
+  <script src="corrective.js"></script>
+  <script src="pending-modules.js"></script>
+  <script src="qa-data.js"></script>
+  <script src="qa.js"></script>
+  <script src="sms-data.js"></script>
+  <script src="sms.js"></script>
+  <script src="operability-data.js"></script>
+  <script src="operability.js"></script>
+  <script src="training-data.js"></script>
+  <script src="training.js"></script>
+  <script src="licenses-data.js"></script>
+  <script src="licenses.js"></script>
+  <script src="warehouse-data.js"></script>
+  <script src="warehouse.js"></script>
+  <script src="documentation-data.js"></script>
+  <script src="documentation.js"></script>
+  <script src="records-data.js"></script>
+  <script src="records.js"></script>
+  <script src="failures-data.js"></script>
+  <script src="failures.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
